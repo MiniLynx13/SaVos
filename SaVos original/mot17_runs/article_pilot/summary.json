@@ -1,0 +1,290 @@
+[
+  {
+    "sequence": "MOT17-09-FRCNN",
+    "track_id": 1,
+    "history": [
+      2,
+      6
+    ],
+    "evaluation": [
+      7,
+      8
+    ],
+    "forecast_started": 7,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      179,
+      435,
+      467,
+      723
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "prefix_equal_through": 8,
+    "baseline": {
+      "active": 2,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.5263277040793227,
+      "exit_error": 26.259318704940846,
+      "exit_ok": true,
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "gated": {
+      "active": 0,
+      "gap": 2,
+      "held": false,
+      "exit_iou": 0.5263277040793227,
+      "exit_error": 26.259318704940846,
+      "exit_ok": true,
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-04-FRCNN",
+    "track_id": 89,
+    "history": [
+      420,
+      424
+    ],
+    "evaluation": [
+      425,
+      429
+    ],
+    "forecast_started": 425,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      1193,
+      500,
+      1425,
+      732
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      420,
+      421,
+      422,
+      423,
+      424
+    ],
+    "prefix_equal_through": 426,
+    "baseline": {
+      "active": 5,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.20724055907738756,
+      "exit_error": 67.17834103633798,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 1,
+      "gap": 4,
+      "held": false,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-04-FRCNN",
+    "track_id": 89,
+    "history": [
+      420,
+      424
+    ],
+    "evaluation": [
+      425,
+      439
+    ],
+    "forecast_started": 425,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      1212,
+      500,
+      1454,
+      742
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      420,
+      421,
+      422,
+      423,
+      424
+    ],
+    "prefix_equal_through": 426,
+    "baseline": {
+      "active": 15,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 114.77002443277941,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 7,
+      "held": false,
+      "exit_iou": 0.0,
+      "exit_error": 114.77002443277941,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 4,
+    "history": [
+      196,
+      200
+    ],
+    "evaluation": [
+      201,
+      215
+    ],
+    "forecast_started": 201,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1582,
+      532,
+      1755,
+      705
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      196,
+      197,
+      198,
+      199,
+      200
+    ],
+    "prefix_equal_through": 202,
+    "baseline": {
+      "active": 15,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.06911371204233954,
+      "exit_error": 68.50337199800938,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 14,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.06911371204233954,
+      "exit_error": 68.50337199800938,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 22,
+    "history": [
+      30,
+      34
+    ],
+    "evaluation": [
+      39,
+      43
+    ],
+    "forecast_started": 35,
+    "negative": true,
+    "fps": 30,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "prefix_equal_through": 36,
+    "baseline": {
+      "active": 5,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 5,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  }
+]
