@@ -256,7 +256,7 @@
     ],
     "forecast_started": 35,
     "negative": true,
-    "fps": 30,
+    "fps": 30.0,
     "square_xyxy": null,
     "mask_threshold": 0.5,
     "max_box_scale": 1.25,

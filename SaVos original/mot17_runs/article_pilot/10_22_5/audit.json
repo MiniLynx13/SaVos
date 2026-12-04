@@ -11,8 +11,36 @@
   ],
   "forecast_started": 35,
   "negative": true,
-  "fps": 30,
+  "fps": 30.0,
   "square_xyxy": null,
+  "mask_threshold": 0.5,
+  "max_box_scale": 1.25,
+  "read_frames": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "prefix_equal_through": 36,
+  "baseline": {
+    "active": 5,
+    "gap": 0,
+    "held": true,
+    "exit_iou": null,
+    "exit_error": null,
+    "exit_ok": false,
+    "links": []
+  },
+  "gated": {
+    "active": 5,
+    "gap": 0,
+    "held": true,
+    "exit_iou": null,
+    "exit_error": null,
+    "exit_ok": false,
+    "links": []
+  },
   "visible_boxes_xywh": {
     "30": [
       71.0,
@@ -45,18 +73,8 @@
       81.0
     ]
   },
-  "inputs": "MOT17 visible GT box + GrabCut/box fallback + causal Farneback; zero RGB and mask with last flow after anchor",
-  "mask_threshold": 0.5,
-  "max_box_scale": 1.25,
-  "read_frames": [
-    30,
-    31,
-    32,
-    33,
-    34
-  ],
-  "prefix_equal_through": 36,
-  "memory_sha256": "72d18164cbcc8ad9db12b567af5097c94322f42af0b1dbfe1e4d18dcf68f6d7e",
+  "memory_sha256": "18cc46afdb0c719b1f0f182301d5b3f7ce2b940b6d3650dc411fe8544f9b5907",
+  "inputs": "Visible MOT17 GT boxes, GrabCut/box fallback and causal Farneback; zero RGB and mask with last flow after history.",
   "frames": [
     {
       "frame": 35,
@@ -214,23 +232,5 @@
       "baseline_associated_id": null,
       "gated_associated_id": null
     }
-  ],
-  "baseline": {
-    "active": 5,
-    "gap": 0,
-    "held": true,
-    "exit_iou": null,
-    "exit_error": null,
-    "exit_ok": false,
-    "links": []
-  },
-  "gated": {
-    "active": 5,
-    "gap": 0,
-    "held": true,
-    "exit_iou": null,
-    "exit_error": null,
-    "exit_ok": false,
-    "links": []
-  }
+  ]
 }

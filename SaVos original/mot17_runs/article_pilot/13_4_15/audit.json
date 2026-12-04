@@ -18,6 +18,46 @@
     1755,
     705
   ],
+  "mask_threshold": 0.5,
+  "max_box_scale": 1.25,
+  "read_frames": [
+    196,
+    197,
+    198,
+    199,
+    200
+  ],
+  "prefix_equal_through": 202,
+  "baseline": {
+    "active": 15,
+    "gap": 0,
+    "held": true,
+    "exit_iou": 0.06911371204233954,
+    "exit_error": 68.50337199800938,
+    "exit_ok": false,
+    "links": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "gated": {
+    "active": 14,
+    "gap": 1,
+    "held": true,
+    "exit_iou": 0.06911371204233954,
+    "exit_error": 68.50337199800938,
+    "exit_ok": false,
+    "links": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
   "visible_boxes_xywh": {
     "196": [
       1605.0,
@@ -50,18 +90,8 @@
       130.0
     ]
   },
-  "inputs": "MOT17 visible GT box + GrabCut/box fallback + causal Farneback; zero RGB and mask with last flow after anchor",
-  "mask_threshold": 0.5,
-  "max_box_scale": 1.25,
-  "read_frames": [
-    196,
-    197,
-    198,
-    199,
-    200
-  ],
-  "prefix_equal_through": 202,
-  "memory_sha256": "f6c0fefbaff0e58b12a848883206b9751ace078292930d5dd376372bc96b91ce",
+  "memory_sha256": "303bc845bc54cf37c8464575d2e7e7513c441b56044a54a139c0a630ab24b60b",
+  "inputs": "Visible MOT17 GT boxes, GrabCut/box fallback and causal Farneback; zero RGB and mask with last flow after history.",
   "frames": [
     {
       "frame": 201,
@@ -438,35 +468,5 @@
       "baseline_associated_id": null,
       "gated_associated_id": null
     }
-  ],
-  "baseline": {
-    "active": 15,
-    "gap": 0,
-    "held": true,
-    "exit_iou": 0.06911371204233954,
-    "exit_error": 68.50337199800938,
-    "exit_ok": false,
-    "links": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ]
-  },
-  "gated": {
-    "active": 14,
-    "gap": 1,
-    "held": true,
-    "exit_iou": 0.06911371204233954,
-    "exit_error": 68.50337199800938,
-    "exit_ok": false,
-    "links": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ]
-  }
+  ]
 }

@@ -18,6 +18,46 @@
     467,
     723
   ],
+  "mask_threshold": 0.5,
+  "max_box_scale": 1.25,
+  "read_frames": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "prefix_equal_through": 8,
+  "baseline": {
+    "active": 2,
+    "gap": 0,
+    "held": true,
+    "exit_iou": 0.5263277040793227,
+    "exit_error": 26.259318704940846,
+    "exit_ok": true,
+    "links": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "gated": {
+    "active": 0,
+    "gap": 2,
+    "held": false,
+    "exit_iou": 0.5263277040793227,
+    "exit_error": 26.259318704940846,
+    "exit_ok": true,
+    "links": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
   "visible_boxes_xywh": {
     "2": [
       261.0,
@@ -50,18 +90,8 @@
       264.0
     ]
   },
-  "inputs": "MOT17 visible GT box + GrabCut/box fallback + causal Farneback; zero RGB and mask with last flow after anchor",
-  "mask_threshold": 0.5,
-  "max_box_scale": 1.25,
-  "read_frames": [
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "prefix_equal_through": 8,
-  "memory_sha256": "1a264f0aa0f64141c30b268db9c045ee0b76b9bb70c9f90ce6d31d54cef9beef",
+  "memory_sha256": "46c5f29f90ea641422cf4f2328985cbf47b9d9a7c3b15e84ea6a8a23687d5071",
+  "inputs": "Visible MOT17 GT boxes, GrabCut/box fallback and causal Farneback; zero RGB and mask with last flow after history.",
   "frames": [
     {
       "frame": 7,
@@ -186,35 +216,5 @@
       "baseline_associated_id": 1,
       "gated_associated_id": 1
     }
-  ],
-  "baseline": {
-    "active": 2,
-    "gap": 0,
-    "held": true,
-    "exit_iou": 0.5263277040793227,
-    "exit_error": 26.259318704940846,
-    "exit_ok": true,
-    "links": [
-      1,
-      1,
-      1,
-      1,
-      1
-    ]
-  },
-  "gated": {
-    "active": 0,
-    "gap": 2,
-    "held": false,
-    "exit_iou": 0.5263277040793227,
-    "exit_error": 26.259318704940846,
-    "exit_ok": true,
-    "links": [
-      1,
-      1,
-      1,
-      1,
-      1
-    ]
-  }
+  ]
 }

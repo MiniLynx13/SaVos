@@ -1,0 +1,8 @@
+{
+  "python": "3.12.0",
+  "checkpoint_sha256": "27d58c742cfc92d44a458260d9a3393dc551d89bf80519f8ba72f1c97475fd6b",
+  "torch": "2.9.1",
+  "numpy": "2.2.6",
+  "opencv-python": "4.12.0.88",
+  "Pillow": "11.1.0"
+}

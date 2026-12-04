@@ -1,0 +1,1330 @@
+[
+  {
+    "sequence": "MOT17-05-FRCNN",
+    "track_id": 47,
+    "history": [
+      400,
+      404
+    ],
+    "evaluation": [
+      409,
+      418
+    ],
+    "forecast_started": 405,
+    "negative": true,
+    "fps": 14.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      400,
+      401,
+      402,
+      403,
+      404
+    ],
+    "prefix_equal_through": 406,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-05-FRCNN",
+    "track_id": 1,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 14.0,
+    "square_xyxy": [
+      0,
+      119,
+      267,
+      386
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.15761220801392303,
+      "exit_error": 68.40259526554895,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.15761220801392303,
+      "exit_error": 68.40259526554895,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-05-FRCNN",
+    "track_id": 2,
+    "history": [
+      234,
+      238
+    ],
+    "evaluation": [
+      239,
+      248
+    ],
+    "forecast_started": 239,
+    "negative": false,
+    "fps": 14.0,
+    "square_xyxy": [
+      225,
+      107,
+      457,
+      339
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      234,
+      235,
+      236,
+      237,
+      238
+    ],
+    "prefix_equal_through": 240,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.3438091946681599,
+      "exit_error": 45.78551601284516,
+      "exit_ok": true,
+      "links": [
+        2,
+        2,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.3438091946681599,
+      "exit_error": 45.78551601284516,
+      "exit_ok": true,
+      "links": [
+        2,
+        2,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 11,
+    "history": [
+      164,
+      168
+    ],
+    "evaluation": [
+      173,
+      182
+    ],
+    "forecast_started": 169,
+    "negative": true,
+    "fps": 30.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "prefix_equal_through": 170,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 17,
+    "history": [
+      275,
+      279
+    ],
+    "evaluation": [
+      284,
+      293
+    ],
+    "forecast_started": 280,
+    "negative": true,
+    "fps": 30.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      275,
+      276,
+      277,
+      278,
+      279
+    ],
+    "prefix_equal_through": 281,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 3,
+      "gap": 7,
+      "held": false,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 1,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      1259,
+      381,
+      1550,
+      672
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.4043629664330163,
+      "exit_error": 40.61890579290018,
+      "exit_ok": true,
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "gated": {
+      "active": 7,
+      "gap": 3,
+      "held": false,
+      "exit_iou": 0.4043629664330163,
+      "exit_error": 40.61890579290018,
+      "exit_ok": true,
+      "links": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 2,
+    "history": [
+      31,
+      35
+    ],
+    "evaluation": [
+      36,
+      45
+    ],
+    "forecast_started": 36,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      1024,
+      425,
+      1238,
+      639
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "prefix_equal_through": 37,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.08365956212846165,
+      "exit_error": 69.82733002246617,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.08365956212846165,
+      "exit_error": 69.82733002246617,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 3,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      536,
+      402,
+      784,
+      650
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.3338468806534622,
+      "exit_error": 48.26243818388297,
+      "exit_ok": true,
+      "links": [
+        3,
+        3,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.3338468806534622,
+      "exit_error": 48.26243818388297,
+      "exit_ok": true,
+      "links": [
+        3,
+        3,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-10-FRCNN",
+    "track_id": 4,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 30.0,
+    "square_xyxy": [
+      1127,
+      398,
+      1278,
+      549
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.30140845070422534,
+      "exit_error": 27.902732841067735,
+      "exit_ok": true,
+      "links": [
+        4,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.30140845070422534,
+      "exit_error": 27.902732841067735,
+      "exit_ok": true,
+      "links": [
+        4,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 9,
+    "history": [
+      7,
+      11
+    ],
+    "evaluation": [
+      16,
+      25
+    ],
+    "forecast_started": 12,
+    "negative": true,
+    "fps": 25.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "prefix_equal_through": 13,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 10,
+    "history": [
+      16,
+      20
+    ],
+    "evaluation": [
+      25,
+      34
+    ],
+    "forecast_started": 21,
+    "negative": true,
+    "fps": 25.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "prefix_equal_through": 22,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 11,
+    "history": [
+      25,
+      29
+    ],
+    "evaluation": [
+      34,
+      43
+    ],
+    "forecast_started": 30,
+    "negative": true,
+    "fps": 25.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "prefix_equal_through": 31,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 15,
+    "history": [
+      132,
+      136
+    ],
+    "evaluation": [
+      141,
+      150
+    ],
+    "forecast_started": 137,
+    "negative": true,
+    "fps": 25.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "prefix_equal_through": 138,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 5,
+      "gap": 5,
+      "held": false,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 17,
+    "history": [
+      151,
+      155
+    ],
+    "evaluation": [
+      160,
+      169
+    ],
+    "forecast_started": 156,
+    "negative": true,
+    "fps": 25.0,
+    "square_xyxy": null,
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      151,
+      152,
+      153,
+      154,
+      155
+    ],
+    "prefix_equal_through": 157,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    },
+    "gated": {
+      "active": 6,
+      "gap": 4,
+      "held": false,
+      "exit_iou": null,
+      "exit_error": null,
+      "exit_ok": false,
+      "links": []
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 2,
+    "history": [
+      74,
+      78
+    ],
+    "evaluation": [
+      79,
+      88
+    ],
+    "forecast_started": 79,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1590,
+      564,
+      1811,
+      785
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "prefix_equal_through": 80,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.25098461536831634,
+      "exit_error": 53.398215183333846,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.25098461536831634,
+      "exit_error": 53.398215183333846,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 5,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1522,
+      559,
+      1703,
+      740
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 81.14110801431072,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 81.14110801431072,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 6,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1619,
+      561,
+      1801,
+      743
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 82.11085571928432,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 82.11085571928432,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 7,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1426,
+      497,
+      1556,
+      627
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.0343489878872004,
+      "exit_error": 32.09598736267754,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.0343489878872004,
+      "exit_error": 32.09598736267754,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 13,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      441,
+      528,
+      573,
+      660
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.49756889046158725,
+      "exit_error": 15.018258744046362,
+      "exit_ok": true,
+      "links": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ]
+    },
+    "gated": {
+      "active": 7,
+      "gap": 3,
+      "held": false,
+      "exit_iou": 0.49756889046158725,
+      "exit_error": 15.018258744046362,
+      "exit_ok": true,
+      "links": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 14,
+    "history": [
+      1,
+      5
+    ],
+    "evaluation": [
+      6,
+      15
+    ],
+    "forecast_started": 6,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      480,
+      532,
+      611,
+      663
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prefix_equal_through": 7,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.3161763663873378,
+      "exit_error": 26.229998425139346,
+      "exit_ok": true,
+      "links": [
+        14,
+        14,
+        14,
+        14,
+        null
+      ]
+    },
+    "gated": {
+      "active": 8,
+      "gap": 2,
+      "held": true,
+      "exit_iou": 0.3161763663873378,
+      "exit_error": 26.229998425139346,
+      "exit_ok": true,
+      "links": [
+        14,
+        14,
+        14,
+        14,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 16,
+    "history": [
+      22,
+      26
+    ],
+    "evaluation": [
+      27,
+      36
+    ],
+    "forecast_started": 27,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      548,
+      534,
+      665,
+      651
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "prefix_equal_through": 28,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.6386036135619109,
+      "exit_error": 5.162332172760105,
+      "exit_ok": true,
+      "links": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "gated": {
+      "active": 5,
+      "gap": 5,
+      "held": false,
+      "exit_iou": 0.6386036135619109,
+      "exit_error": 5.162332172760105,
+      "exit_ok": true,
+      "links": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 19,
+    "history": [
+      64,
+      68
+    ],
+    "evaluation": [
+      69,
+      78
+    ],
+    "forecast_started": 69,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      514,
+      526,
+      647,
+      659
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "prefix_equal_through": 70,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.02533071117610475,
+      "exit_error": 37.88907857669047,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.02533071117610475,
+      "exit_error": 37.88907857669047,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 32,
+    "history": [
+      94,
+      98
+    ],
+    "evaluation": [
+      99,
+      108
+    ],
+    "forecast_started": 99,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1471,
+      517,
+      1553,
+      599
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "prefix_equal_through": 100,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 33.97932792982375,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.0,
+      "exit_error": 33.97932792982375,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "sequence": "MOT17-13-FRCNN",
+    "track_id": 33,
+    "history": [
+      46,
+      50
+    ],
+    "evaluation": [
+      51,
+      60
+    ],
+    "forecast_started": 51,
+    "negative": false,
+    "fps": 25.0,
+    "square_xyxy": [
+      1346,
+      497,
+      1435,
+      586
+    ],
+    "mask_threshold": 0.5,
+    "max_box_scale": 1.25,
+    "read_frames": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "prefix_equal_through": 52,
+    "baseline": {
+      "active": 10,
+      "gap": 0,
+      "held": true,
+      "exit_iou": 0.18320135243349053,
+      "exit_error": 15.918551561416528,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "gated": {
+      "active": 9,
+      "gap": 1,
+      "held": true,
+      "exit_iou": 0.18320135243349053,
+      "exit_error": 15.918551561416528,
+      "exit_ok": false,
+      "links": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

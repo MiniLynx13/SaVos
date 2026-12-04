@@ -18,6 +18,46 @@
     1425,
     732
   ],
+  "mask_threshold": 0.5,
+  "max_box_scale": 1.25,
+  "read_frames": [
+    420,
+    421,
+    422,
+    423,
+    424
+  ],
+  "prefix_equal_through": 426,
+  "baseline": {
+    "active": 5,
+    "gap": 0,
+    "held": true,
+    "exit_iou": 0.20724055907738756,
+    "exit_error": 67.17834103633798,
+    "exit_ok": false,
+    "links": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "gated": {
+    "active": 1,
+    "gap": 4,
+    "held": false,
+    "exit_iou": null,
+    "exit_error": null,
+    "exit_ok": false,
+    "links": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
   "visible_boxes_xywh": {
     "420": [
       1233.0,
@@ -50,18 +90,8 @@
       203.0
     ]
   },
-  "inputs": "MOT17 visible GT box + GrabCut/box fallback + causal Farneback; zero RGB and mask with last flow after anchor",
-  "mask_threshold": 0.5,
-  "max_box_scale": 1.25,
-  "read_frames": [
-    420,
-    421,
-    422,
-    423,
-    424
-  ],
-  "prefix_equal_through": 426,
-  "memory_sha256": "2f375c607e8f09b6c0083ea9cd7d8aa468f5cd45519df7f2659d81121d82be85",
+  "memory_sha256": "125d08c90fe5e991429dc55f6dcf3dd60e846ea90c23b63102fd831c1d5d9c4a",
+  "inputs": "Visible MOT17 GT boxes, GrabCut/box fallback and causal Farneback; zero RGB and mask with last flow after history.",
   "frames": [
     {
       "frame": 425,
@@ -218,35 +248,5 @@
       "baseline_associated_id": null,
       "gated_associated_id": null
     }
-  ],
-  "baseline": {
-    "active": 5,
-    "gap": 0,
-    "held": true,
-    "exit_iou": 0.20724055907738756,
-    "exit_error": 67.17834103633798,
-    "exit_ok": false,
-    "links": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ]
-  },
-  "gated": {
-    "active": 1,
-    "gap": 4,
-    "held": false,
-    "exit_iou": null,
-    "exit_error": null,
-    "exit_ok": false,
-    "links": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ]
-  }
+  ]
 }

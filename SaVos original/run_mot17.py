@@ -10,6 +10,7 @@ import torch
 from PIL import Image, ImageDraw
 
 from models.savos import SavosModel
+from mot17_evaluation import evaluate_window
 from mot17_occlusion import workspace_output
 from reachability_gate import box_iou, center, reachability_gate
 
@@ -99,7 +100,7 @@ def cap_box(box, anchor, scale):
 
 
 @torch.inference_mode()
-def predict(model, episode, data, device, mask_threshold):
+def predict(model, episode, data, device, mask_threshold, on_memory=None):
     start = data["first_occluded"]
     exit_frame = data["first_after_occlusion"]
     anchor = data["boxes_xywh"][str(start - 1)]
@@ -120,12 +121,16 @@ def predict(model, episode, data, device, mask_threshold):
         visible = visible_mask(rgb, data["boxes_xywh"][str(frame)], crop)
         base_flow = np.median(flow[visible > 0], axis=0) if visible.any() else np.zeros(2, np.float32)
         prediction, memory = forecast_step(model, rgb / 255.0, visible, flow, base_flow, memory, device)
+        if on_memory is not None:
+            on_memory(frame, memory)
         last_gray = gray
     for frame in range(start, exit_frame + 1):
         yield frame, mask_box(prediction, crop, mask_threshold)
         if frame < exit_frame:
             prediction, memory = forecast_step(
                 model, np.zeros_like(rgb), np.zeros_like(visible), flow, base_flow, memory, device)
+            if on_memory is not None:
+                on_memory(frame, memory)
 
 
 def run(args):
@@ -139,7 +144,6 @@ def run(args):
     output.parent.mkdir(parents=True, exist_ok=True)
     output.mkdir()
     results = []
-    missing = longest_gap = 0
     for frame, mask_bounds in predictions:
         raw = cap_box(mask_bounds, anchor, args.max_box_scale)
         accepted, distance, radius = (False, None, None) if raw is None else reachability_gate(
@@ -150,9 +154,6 @@ def run(args):
             x, y, width, height = box
             ImageDraw.Draw(image).rectangle((x, y, x + width, y + height), outline="lime", width=3)
         image.save(output / f"{frame:06d}.png")
-        if frame < exit_frame:
-            missing = missing + 1 if box is None else 0
-            longest_gap = max(longest_gap, missing)
         score = max(0.0, 1 - distance / radius) if raw is not None else None
         results.append({
             "frame": frame, "mask_box_xywh": mask_bounds, "candidate_xywh": raw, "output_xywh": box,
@@ -167,13 +168,13 @@ def run(args):
         "gate": args.gate, "person_height_m": args.person_height, "sequence": data["sequence"],
         "mask_threshold": args.mask_threshold, "max_box_scale": args.max_box_scale,
         "track_id": data["track_id"], "occlusion_length": exit_frame - start,
-        "longest_gap": longest_gap, "retained": longest_gap <= 2,
+        **evaluate_window(row["output_xywh"] for row in results if row["frame"] < exit_frame),
         "exit_iou": iou, "exit_center_error_px": center_error,
         "exit_position_ok": exit_box is not None and (iou >= 0.3 or center_error <= 0.5 * exit_gt[2]),
         "frames": results,
     }
     (output / "predictions.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(f"{output}: retained={summary['retained']}, longest_gap={longest_gap}, exit_iou={iou}")
+    print(f"{output}: retained={summary['retained']}, longest_gap={summary['longest_gap']}, exit_iou={iou}")
 
 
 def main():

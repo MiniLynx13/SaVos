@@ -1,0 +1,372 @@
+{
+  "sequence": "MOT17-10-FRCNN",
+  "track_id": 4,
+  "history": [
+    1,
+    5
+  ],
+  "evaluation": [
+    6,
+    15
+  ],
+  "forecast_started": 6,
+  "negative": false,
+  "fps": 30.0,
+  "square_xyxy": [
+    1127,
+    398,
+    1278,
+    549
+  ],
+  "mask_threshold": 0.5,
+  "max_box_scale": 1.25,
+  "read_frames": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "prefix_equal_through": 7,
+  "baseline": {
+    "active": 10,
+    "gap": 0,
+    "held": true,
+    "exit_iou": 0.30140845070422534,
+    "exit_error": 27.902732841067735,
+    "exit_ok": true,
+    "links": [
+      4,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "gated": {
+    "active": 8,
+    "gap": 2,
+    "held": true,
+    "exit_iou": 0.30140845070422534,
+    "exit_error": 27.902732841067735,
+    "exit_ok": true,
+    "links": [
+      4,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "visible_boxes_xywh": {
+    "1": [
+      1231.0,
+      411.0,
+      36.0,
+      112.0
+    ],
+    "2": [
+      1222.0,
+      410.0,
+      39.0,
+      115.0
+    ],
+    "3": [
+      1213.0,
+      410.0,
+      42.0,
+      117.0
+    ],
+    "4": [
+      1204.0,
+      409.0,
+      45.0,
+      120.0
+    ],
+    "5": [
+      1195.0,
+      409.0,
+      48.0,
+      122.0
+    ]
+  },
+  "memory_sha256": "ffb6a37749733355baa6e0e1f121711e1e1d9019d1a9c068a0e8e8c68b0fd0b7",
+  "inputs": "Visible MOT17 GT boxes, GrabCut/box fallback and causal Farneback; zero RGB and mask with last flow after history.",
+  "frames": [
+    {
+      "frame": 6,
+      "baseline": [
+        1173.8125,
+        393.75,
+        60.0,
+        137.25
+      ],
+      "gated": null,
+      "distance_px": 16.994139614879007,
+      "radius_px": 3.3490196078431373,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 7,
+      "baseline": [
+        1181.125,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": null,
+      "distance_px": 8.102432601540109,
+      "radius_px": 6.698039215686275,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 8,
+      "baseline": [
+        1181.125,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.125,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 8.102432601540109,
+      "radius_px": 10.047058823529412,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 9,
+      "baseline": [
+        1181.125,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.125,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 8.102432601540109,
+      "radius_px": 13.39607843137255,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 10,
+      "baseline": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.556880660199683,
+      "radius_px": 16.745098039215684,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 11,
+      "baseline": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.556880660199683,
+      "radius_px": 20.094117647058823,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 12,
+      "baseline": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.556880660199683,
+      "radius_px": 23.44313725490196,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 13,
+      "baseline": [
+        1182.25,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1182.25,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.014006634050185,
+      "radius_px": 26.7921568627451,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 14,
+      "baseline": [
+        1182.25,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1182.25,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.014006634050185,
+      "radius_px": 30.141176470588235,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 15,
+      "baseline": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "gated": [
+        1181.6875,
+        397.5625,
+        60.0,
+        141.0625
+      ],
+      "distance_px": 7.556880660199683,
+      "radius_px": 33.49019607843137,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 16,
+      "baseline": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "gated": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "distance_px": 6.75,
+      "radius_px": 36.83921568627451,
+      "baseline_associated_id": 4,
+      "gated_associated_id": 4
+    },
+    {
+      "frame": 17,
+      "baseline": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "gated": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "distance_px": 6.75,
+      "radius_px": 40.188235294117646,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 18,
+      "baseline": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "gated": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "distance_px": 6.75,
+      "radius_px": 43.537254901960786,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 19,
+      "baseline": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "gated": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "distance_px": 6.75,
+      "radius_px": 46.88627450980392,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    },
+    {
+      "frame": 20,
+      "baseline": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "gated": [
+        1182.25,
+        401.375,
+        60.0,
+        137.25
+      ],
+      "distance_px": 6.75,
+      "radius_px": 50.23529411764706,
+      "baseline_associated_id": null,
+      "gated_associated_id": null
+    }
+  ]
+}

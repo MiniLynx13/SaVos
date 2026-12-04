@@ -4,6 +4,7 @@ import math
 import re
 from pathlib import Path
 from statistics import mean, median
+from mot17_evaluation import evaluate_window
 
 from reachability_gate import box_iou, center
 
@@ -47,9 +48,8 @@ def summarize(run, boxes):
     heights = [box[3] / gt[3] for box, gt in detected]
     areas = [width * height for width, height in zip(widths, heights)]
     return {
-        "retained": run["retained"],
+        **evaluate_window(box for box, _ in samples),
         "coverage": len(detected) / len(samples),
-        "longest_gap": run["longest_gap"],
         "iou": mean(box_iou(box, gt) if box is not None else 0 for box, gt in samples),
         "width_ratio": median(widths) if widths else None,
         "height_ratio": median(heights) if heights else None,
